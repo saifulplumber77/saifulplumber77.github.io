@@ -54,6 +54,11 @@
   details summary { font-weight: bold; color: #0f3d5e; cursor: pointer; }
   details p { margin-top: 8px; }
 
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .gallery figure { background:#fff; border-radius:12px; overflow:hidden; }
+  .gallery img { width:100%; height:240px; object-fit:cover; display:block; }
+  .gallery figcaption { padding:10px 12px; font-size:14px; }
+  .alt details { background: #fff; }
   footer { background: #0f3d5e; color: #cfd8e3; text-align: center; padding: 22px 0; font-size: 14px; }
 
   .wa-float { position: fixed; right: 18px; bottom: 18px; background: #25d366; color: #fff; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
@@ -89,6 +94,20 @@
 
 <section class="alt">
   <div class="wrap">
+    <h2>Contoh Kerja Kami</h2>
+    <div class="gallery">
+      <figure><img src="img/paip-meter-air.jpg" alt="Tukar paip utama dan sambungan meter air - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Tukar paip utama dan sambungan meter air</figcaption></figure>
+      <figure><img src="img/kabinet-sinki-dapur.jpg" alt="Buat kabinet sinki dapur dan pasang tiles - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Buat kabinet sinki dapur dan pasang tiles</figcaption></figure>
+      <figure><img src="img/bumbung-bocor-pita-kalis-air.jpg" alt="Tampal bocor bumbung guna pita kalis air - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Tampal bocor bumbung guna pita kalis air</figcaption></figure>
+      <figure><img src="img/simen-talang-bumbung.jpg" alt="Kerja simen pada talang bumbung - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Kerja simen pada talang bumbung</figcaption></figure>
+      <figure><img src="img/paip-vent-bumbung.jpg" alt="Baiki bocor sekeliling paip vent di bumbung - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Baiki bocor sekeliling paip vent di bumbung</figcaption></figure>
+      <figure><img src="img/kalis-air-paip-vent.jpg" alt="Siap lapisan kalis air sekeliling paip vent - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Siap lapisan kalis air sekeliling paip vent</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <h2>Kenapa Pilih Kami</h2>
     <div class="grid">
       <div class="card"><h3>Berpengalaman</h3><p>Sudah lama buat kerja ini dan faham kehendak pelanggan.</p></div>
@@ -98,7 +117,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <h2>Cara Tempah Servis</h2>
     <div class="grid steps">
@@ -109,15 +128,16 @@
   </div>
 </section>
 
-<section class="alt">
+<section>
   <div class="wrap area">
     <h2>Kawasan Servis</h2>
     <p>Kuala Lumpur • Selangor dan kawasan sekitarnya</p>
+    <p style="margin-top:12px"><a href="plumber-gombak.html" style="color:#1e6091;font-weight:bold">Gombak</a> • <a href="plumber-ampang.html" style="color:#1e6091;font-weight:bold">Ampang</a> • <a href="plumber-selayang.html" style="color:#1e6091;font-weight:bold">Selayang</a> • <a href="plumber-cheras.html" style="color:#1e6091;font-weight:bold">Cheras</a> • <a href="plumber-keramat.html" style="color:#1e6091;font-weight:bold">Keramat</a></p>
     <p style="margin-top:16px"><a href="https://maps.app.goo.gl/5DDjxH9yi1TeTcCE9" target="_blank" rel="noopener" style="color:#1e6091;font-weight:bold">📍 Lihat kami di Google Maps</a></p>
   </div>
 </section>
 
-<section id="soalan">
+<section class="alt" id="soalan">
   <div class="wrap">
     <h2>Soalan Lazim</h2>
     <details><summary>Kawasan mana Saiful Plumber &amp; Renovation buat servis?</summary><p>Kami buat servis di sekitar Kuala Lumpur dan Selangor. Hantar lokasi anda di WhatsApp untuk semak kawasan anda.</p></details>
@@ -127,7 +147,7 @@
   </div>
 </section>
 
-<section class="alt contact" id="hubungi">
+<section class="contact" id="hubungi">
   <div class="wrap">
     <h2>Hubungi Kami</h2>
     <p>Hantar gambar masalah atau tanya sebut harga terus di WhatsApp.</p>
