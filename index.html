@@ -18,148 +18,123 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kawasan mana Saiful Plumber & Renovation buat servis?", "acceptedAnswer": {"@type": "Answer", "text": "Kami buat servis di sekitar Kuala Lumpur dan Selangor. Hantar lokasi anda di WhatsApp untuk semak kawasan anda."}}, {"@type": "Question", "name": "Macam mana nak dapat sebut harga?", "acceptedAnswer": {"@type": "Answer", "text": "Hantar gambar atau video masalah di WhatsApp 014-285 1640. Kami akan beri sebut harga dulu sebelum kerja dimulakan."}}, {"@type": "Question", "name": "Servis apa yang Saiful Plumber & Renovation buat?", "acceptedAnswer": {"@type": "Answer", "text": "Baiki paip bocor dan tersumbat, pasang tandas, sinki, pam air dan water heater, baiki bumbung bocor serta kerja renovation rumah."}}, {"@type": "Question", "name": "Boleh baiki bumbung bocor sekali dengan kerja paip?", "acceptedAnswer": {"@type": "Answer", "text": "Boleh. Kami buat kerja paip, bumbung bocor dan renovation, jadi anda boleh uruskan semua dengan satu pihak."}}]}</script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; line-height: 1.6; background: #ffffff; }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  html { scroll-behavior: smooth; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1f2937; line-height: 1.6; background: #ffffff; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
 
-  header { background: #0f3d5e; color: #fff; padding: 14px 0; }
+  /* Header Melekat (Sticky) */
+  header { background: #0b2d48; color: #fff; padding: 14px 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.15); }
   header .wrap { display: flex; justify-content: space-between; align-items: center; }
-  .logo { font-size: 20px; font-weight: bold; }
-  header a { color: #fff; text-decoration: none; font-size: 14px; }
+  .logo { font-size: 18px; font-weight: 800; letter-spacing: 0.3px; }
+  .logo span { color: #38bdf8; }
+  .nav-btn { background: rgba(255,255,255,0.12); color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; padding: 7px 14px; border-radius: 20px; }
 
-  .hero { background: linear-gradient(135deg, #0f3d5e, #1e6091); color: #fff; padding: 60px 0; text-align: center; }
-  .hero h1 { font-size: 30px; margin-bottom: 12px; }
-  .hero p { font-size: 17px; margin-bottom: 26px; opacity: .95; }
+  /* Hero Banner Dengan Gambar Kerja Sebenar */
+  .hero {
+    background: linear-gradient(rgba(11, 45, 72, 0.82), rgba(15, 61, 94, 0.88)), url('img/kabinet-sinki-dapur.jpg') center/cover no-repeat;
+    color: #fff;
+    padding: 75px 0 65px;
+    text-align: center;
+  }
+  .hero-badge { display: inline-block; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.5); color: #e0f2fe; font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 20px; margin-bottom: 16px; }
+  .hero h1 { font-size: 32px; font-weight: 800; line-height: 1.25; margin-bottom: 14px; }
+  .hero p { font-size: 17px; max-width: 620px; margin: 0 auto 28px; color: #e2e8f0; }
 
-  .btn { display: inline-block; background: #25d366; color: #fff; padding: 14px 28px; border-radius: 30px; font-weight: bold; text-decoration: none; font-size: 17px; }
-  .btn:hover { background: #1ebe5a; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #25d366; color: #fff; padding: 15px 30px; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 17px; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35); transition: transform 0.2s, background 0.2s; }
+  .btn:hover { background: #1ebe5a; transform: translateY(-2px); }
 
-  section { padding: 50px 0; }
-  h2 { font-size: 24px; text-align: center; margin-bottom: 28px; color: #0f3d5e; }
+  /* Lencana Kepercayaan (Trust Bar) */
+  .trust-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; margin-top: 28px; font-size: 14px; color: #f1f5f9; font-weight: 500; }
+  .trust-list span { display: inline-flex; align-items: center; gap: 6px; }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-  .card { background: #f3f6f9; border-radius: 12px; padding: 22px; }
-  .card h3 { font-size: 18px; margin-bottom: 6px; color: #0f3d5e; }
+  section { padding: 56px 0; }
+  .section-sub { text-align: center; color: #64748b; font-size: 15px; margin-top: -18px; margin-bottom: 32px; }
+  h2 { font-size: 26px; font-weight: 800; text-align: center; margin-bottom: 24px; color: #0b2d48; }
 
-  .alt { background: #f3f6f9; }
-  .alt .card { background: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04); transition: transform 0.2s; }
+  .card:hover { transform: translateY(-3px); }
+  .card-icon { width: 44px; height: 44px; background: #e0f2fe; color: #0f3d5e; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 14px; }
+  .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; color: #0b2d48; }
+  .card p { font-size: 15px; color: #475569; }
 
-  .area { text-align: center; font-size: 17px; }
+  .alt { background: #f8fafc; }
 
-  .contact { text-align: center; }
-  .contact p { margin-bottom: 22px; }
+  /* Galeri Kerja */
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  .gallery figure { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05); }
+  .gallery img { width: 100%; height: 230px; object-fit: cover; display: block; }
+  .gallery figcaption { padding: 14px 16px; font-size: 14px; font-weight: 600; color: #1e293b; }
 
+  /* Kawasan Servis */
+  .area { text-align: center; }
+  .area-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 22px; }
+  .area-tags a { background: #e0f2fe; color: #0b2d48; text-decoration: none; font-weight: 700; font-size: 14px; padding: 8px 18px; border-radius: 25px; }
+  .area-tags a:hover { background: #0b2d48; color: #fff; }
+  .map-btn { display: inline-block; border: 2px solid #0b2d48; color: #0b2d48; text-decoration: none; font-weight: 700; padding: 10px 22px; border-radius: 30px; font-size: 15px; }
+
+  /* Cara Tempah */
   .steps { counter-reset: step; }
-  .steps .card h3::before { counter-increment: step; content: counter(step) ". "; }
-  details { background: #f3f6f9; border-radius: 12px; padding: 16px 20px; margin-bottom: 12px; }
-  details summary { font-weight: bold; color: #0f3d5e; cursor: pointer; }
-  details p { margin-top: 8px; }
+  .steps .card h3::before { counter-increment: step; content: "Langkah " counter(step) ": "; color: #0284c7; }
 
-  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
-  .gallery figure { background:#fff; border-radius:12px; overflow:hidden; }
-  .gallery img { width:100%; height:240px; object-fit:cover; display:block; }
-  .gallery figcaption { padding:10px 12px; font-size:14px; }
-  .alt details { background: #fff; }
-  footer { background: #0f3d5e; color: #cfd8e3; text-align: center; padding: 22px 0; font-size: 14px; }
+  /* Soalan Lazim */
+  details { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px 20px; margin-bottom: 12px; }
+  details summary { font-weight: 700; color: #0b2d48; cursor: pointer; font-size: 16px; }
+  details p { margin-top: 10px; color: #475569; font-size: 15px; }
 
-  .wa-float { position: fixed; right: 18px; bottom: 18px; background: #25d366; color: #fff; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+  /* Kotak Hubungi */
+  .contact-box { background: linear-gradient(135deg, #0b2d48, #164e78); color: #fff; border-radius: 18px; padding: 40px 24px; text-align: center; }
+  .contact-box h2 { color: #fff; margin-bottom: 10px; }
+  .contact-box p { color: #e2e8f0; margin-bottom: 24px; font-size: 16px; }
+  .contact-info { margin-top: 22px; font-size: 15px; }
+  .contact-info a { color: #fff; text-decoration: none; font-weight: 600; }
+
+  footer { background: #071e30; color: #94a3b8; text-align: center; padding: 24px 20px; font-size: 14px; }
+
+  /* Butang WhatsApp Terapung */
+  .wa-float { position: fixed; right: 18px; bottom: 18px; background: #25d366; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 4px 14px rgba(0,0,0,.3); z-index: 99; }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <div class="logo">Saiful Plumber &amp; Renovation</div>
-    <a href="#hubungi">Hubungi</a>
+    <div class="logo">Saiful <span>Plumber &amp; Renovation</span></div>
+    <a class="nav-btn" href="#hubungi">Hubungi Kami</a>
   </div>
 </header>
 
 <div class="hero">
   <div class="wrap">
-    <h1>Plumber &amp; Renovation KL Selangor</h1>
-    <p>Paip bocor, sinki tersumbat, bumbung bocor dan kerja renovation. Kami datang ke rumah anda.</p>
-    <a class="btn" href="https://wa.me/60142851640" target="_blank" rel="noopener">WhatsApp Kami Sekarang</a>
+    <div class="hero-badge">Servis Pantas Lembah Klang • KL &amp; Selangor</div>
+    <h1>Pakar Plumber, Baiki Bumbung &amp; Renovation Rumah</h1>
+    <p>Selesaikan masalah paip bocor, sinki tersumbat, bumbung bocor dan kerja ubah suai rumah dengan hasil kerja kemas serta harga berpatutan.</p>
+    <a class="btn" href="https://wa.me." target="_blank" rel="noopener">
+      WhatsApp Sebut Harga Percuma
+    </a>
+    <div class="trust-list">
+      <span>✓ Sebut Harga Jelas Sebelum Kerja</span>
+      <span>✓ Hasil Kerja Kemas &amp; Dijamin</span>
+      <span>✓ Terus Datang Ke Lokasi Anda</span>
+    </div>
   </div>
 </div>
 
 <section>
   <div class="wrap">
-    <h2>Servis Kami</h2>
+    <h2>Servis Utama Kami</h2>
+    <p class="section-sub">Penyelesaian lengkap untuk kediaman, pejabat dan premis perniagaan</p>
     <div class="grid">
-      <div class="card"><h3>Paip Bocor &amp; Tersumbat</h3><p>Baiki paip bocor, sinki, tandas dan longkang tersumbat.</p></div>
-      <div class="card"><h3>Pasang &amp; Tukar Barang Bilik Air</h3><p>Pasang tandas, sinki, paip, pam air dan water heater.</p></div>
-      <div class="card"><h3>Bumbung Bocor &amp; Renovation</h3><p>Baiki bumbung bocor, tukar genting, atap zink dan kerja ubah suai rumah.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2>Contoh Kerja Kami</h2>
-    <div class="gallery">
-      <figure><img src="img/paip-meter-air.jpg" alt="Tukar paip utama dan sambungan meter air - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Tukar paip utama dan sambungan meter air</figcaption></figure>
-      <figure><img src="img/kabinet-sinki-dapur.jpg" alt="Buat kabinet sinki dapur dan pasang tiles - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Buat kabinet sinki dapur dan pasang tiles</figcaption></figure>
-      <figure><img src="img/bumbung-bocor-pita-kalis-air.jpg" alt="Tampal bocor bumbung guna pita kalis air - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Tampal bocor bumbung guna pita kalis air</figcaption></figure>
-      <figure><img src="img/simen-talang-bumbung.jpg" alt="Kerja simen pada talang bumbung - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Kerja simen pada talang bumbung</figcaption></figure>
-      <figure><img src="img/paip-vent-bumbung.jpg" alt="Baiki bocor sekeliling paip vent di bumbung - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Baiki bocor sekeliling paip vent di bumbung</figcaption></figure>
-      <figure><img src="img/kalis-air-paip-vent.jpg" alt="Siap lapisan kalis air sekeliling paip vent - Saiful Plumber" loading="lazy" width="675" height="900"><figcaption>Siap lapisan kalis air sekeliling paip vent</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Kenapa Pilih Kami</h2>
-    <div class="grid">
-      <div class="card"><h3>Berpengalaman</h3><p>Sudah lama buat kerja ini dan faham kehendak pelanggan.</p></div>
-      <div class="card"><h3>Harga Jelas</h3><p>Sebut harga diberi dulu sebelum kerja dimulakan.</p></div>
-      <div class="card"><h3>Respon Cepat</h3><p>Mesej kami di WhatsApp, kami balas secepat mungkin.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt">
-  <div class="wrap">
-    <h2>Cara Tempah Servis</h2>
-    <div class="grid steps">
-      <div class="card"><h3>Hantar Gambar</h3><p>WhatsApp gambar atau video masalah paip, bumbung atau bahagian rumah yang nak diubah suai.</p></div>
-      <div class="card"><h3>Dapat Sebut Harga</h3><p>Kami semak dan beri sebut harga dulu. Anda putuskan sebelum kerja bermula.</p></div>
-      <div class="card"><h3>Kami Datang Buat Kerja</h3><p>Tetapkan tarikh, kami datang ke rumah anda di KL atau Selangor dan siapkan kerja.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap area">
-    <h2>Kawasan Servis</h2>
-    <p>Kuala Lumpur • Selangor dan kawasan sekitarnya</p>
-    <p style="margin-top:12px"><a href="plumber-gombak.html" style="color:#1e6091;font-weight:bold">Gombak</a> • <a href="plumber-ampang.html" style="color:#1e6091;font-weight:bold">Ampang</a> • <a href="plumber-selayang.html" style="color:#1e6091;font-weight:bold">Selayang</a> • <a href="plumber-cheras.html" style="color:#1e6091;font-weight:bold">Cheras</a> • <a href="plumber-keramat.html" style="color:#1e6091;font-weight:bold">Keramat</a></p>
-    <p style="margin-top:16px"><a href="https://maps.app.goo.gl/5DDjxH9yi1TeTcCE9" target="_blank" rel="noopener" style="color:#1e6091;font-weight:bold">📍 Lihat kami di Google Maps</a></p>
-  </div>
-</section>
-
-<section class="alt" id="soalan">
-  <div class="wrap">
-    <h2>Soalan Lazim</h2>
-    <details><summary>Kawasan mana Saiful Plumber &amp; Renovation buat servis?</summary><p>Kami buat servis di sekitar Kuala Lumpur dan Selangor. Hantar lokasi anda di WhatsApp untuk semak kawasan anda.</p></details>
-    <details><summary>Macam mana nak dapat sebut harga?</summary><p>Hantar gambar atau video masalah di WhatsApp 014-285 1640. Kami akan beri sebut harga dulu sebelum kerja dimulakan.</p></details>
-    <details><summary>Servis apa yang Saiful Plumber &amp; Renovation buat?</summary><p>Baiki paip bocor dan tersumbat, pasang tandas, sinki, pam air dan water heater, baiki bumbung bocor serta kerja renovation rumah.</p></details>
-    <details><summary>Boleh baiki bumbung bocor sekali dengan kerja paip?</summary><p>Boleh. Kami buat kerja paip, bumbung bocor dan renovation, jadi anda boleh uruskan semua dengan satu pihak.</p></details>
-  </div>
-</section>
-
-<section class="contact" id="hubungi">
-  <div class="wrap">
-    <h2>Hubungi Kami</h2>
-    <p>Hantar gambar masalah atau tanya sebut harga terus di WhatsApp.</p>
-    <a class="btn" href="https://wa.me/60142851640" target="_blank" rel="noopener">WhatsApp Sekarang</a>
-    <p style="margin-top:22px">📞 <a href="tel:+60142851640" style="color:#1f2937">014-285 1640</a><br>✉️ <a href="mailto:saifulplumber77@gmail.com" style="color:#1f2937">saifulplumber77@gmail.com</a></p>
-  </div>
-</section>
-
-<footer>
-  <p>© 2026 Saiful Plumber &amp; Renovation KL Selangor. Hak cipta terpelihara.</p>
-</footer>
-<a class="wa-float" href="https://wa.me/60142851640" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-
-</body>
-</html>
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Paip Bocor &amp; Tersumbat</h3>
+        <p>Baiki paip pecah atau bocor, tukar paip utama meter air, serta selesaikan sinki, tandas dan longkang tersumbat.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚿</div>
+        <h3>Pasang &amp; Tukar Barang Bilik Air</h3>
+        <p>Pemasangan mangkuk tandas, sinki, kepala paip, tangki air, pam air (*water pump*) dan *water heater*.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏠</div>
+        <h3>Bumbung Bocor &amp; Renovation</h3>
