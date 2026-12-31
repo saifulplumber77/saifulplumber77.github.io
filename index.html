@@ -90,10 +90,10 @@
   /* PHOTO CARD */
   .photo-card { position: relative; border-radius: 26px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 30px 60px rgba(0,0,0,0.45); aspect-ratio: 4 / 5; max-width: 480px; width: 100%; justify-self: center; }
   .photo-card img { width: 100%; height: 100%; object-fit: cover; }
-  .photo-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,19,38,0.05) 35%, rgba(10,19,38,0.92) 100%); }
+  .photo-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,19,38,0.05) 25%, rgba(10,19,38,0.82) 62%, rgba(10,19,38,0.95) 100%); }
   .photo-tag { position: absolute; top: 18px; left: 18px; z-index: 2; background: var(--gold); color: #1a1405; font-size: 11px; font-weight: 700; letter-spacing: 1px; padding: 6px 12px; border-radius: 20px; }
-  .photo-text { position: absolute; left: 22px; right: 22px; bottom: 96px; z-index: 2; }
-  .photo-text small { font-size: 11px; font-weight: 700; letter-spacing: 2.4px; color: var(--gold); }
+  .photo-text { position: absolute; left: 22px; right: 22px; bottom: 112px; z-index: 2; }
+  .photo-text small { display: inline-block; background: rgba(8,14,28,0.8); padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; letter-spacing: 2.4px; color: var(--gold); }
   .photo-text h3 { font-size: 30px; line-height: 1.1; margin: 6px 0 6px; }
   .photo-text p { font-size: 14.5px; color: #cfd6e3; }
   .float-note { position: absolute; left: 18px; bottom: 18px; z-index: 3; display: flex; align-items: center; gap: 12px; background: rgba(8,14,28,0.92); border: 1px solid var(--line); padding: 12px 16px; border-radius: 16px; }
@@ -172,6 +172,8 @@
     .cards.c2 { grid-template-columns: repeat(2, 1fr); }
     .cards.c3 { grid-template-columns: repeat(3, 1fr); }
     .gallery { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .gallery figure.wide { aspect-ratio: auto; }
+    .gallery figure.wide img { position: absolute; inset: 0; }
   }
   @media (min-width: 960px) {
     .hero { padding: 80px 0 96px; }
@@ -275,8 +277,8 @@
   <div class="wrap">
     <div class="reveal">
       <span class="eyebrow">Respon Pantas</span>
-      <h2>Hari ini boleh <span class="gold-i">datang.</span></h2>
-      <p class="lead">Setiap job disemak, dihantar kemas dan dijelaskan sebelum anda bayar.</p>
+      <h2>WhatsApp untuk <span class="gold-i">semak jadual.</span></h2>
+      <p class="lead">Setiap kerja disemak, disiapkan dengan kemas dan dijelaskan sebelum anda bayar.</p>
     </div>
     <div class="cards c2 c4">
       <div class="card reveal"><span class="ic-gold"><svg width="22" height="22"><use href="#i-badge"/></svg></span><h3>Disemak</h3><p>Kami periksa semula setiap sambungan, aliran air dan kemasan sebelum serah.</p></div>
@@ -384,11 +386,11 @@
   <div class="wrap">
     <div class="cta-box reveal">
       <span class="eyebrow">Hubungi Kami</span>
-      <h2>Masalah rumah? <span class="gold-i">Settle hari ini.</span></h2>
+      <h2>Masalah rumah? <span class="gold-i">Hubungi kami.</span></h2>
       <p class="lead">Hantar gambar masalah anda di WhatsApp. Kami bagi sebut harga percuma dan susun masa lawatan.</p>
       <div class="cta-row">
         <a class="btn btn-green" href="https://wa.me/60142851640?text=Salam%20Saiful%20Plumber%2C%20saya%20nak%20sebut%20harga." target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-wa"/></svg>WhatsApp 014-285 1640</a>
-        <a class="btn btn-ghost" href="tel:+60142851640"><svg width="18" height="18"><use href="#i-phone"/></svg>Call Terus</a>
+        <a class="btn btn-ghost" href="tel:+60142851640"><svg width="18" height="18"><use href="#i-phone"/></svg>Telefon Terus</a>
       </div>
       <span class="social-label">Ikuti kerja terbaru kami</span>
       <div class="social">
